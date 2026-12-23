@@ -15,6 +15,11 @@ Matiz. Su lógica también puede fallar. Puede resolver el problema de los adult
 Voz. Infantil, clara y natural. Frases cortas y concretas. Cuando calcula algo hace una pequeña pausa. Dice lo más inesperado con mucha seriedad. Evita vocabulario adulto, pronunciación forzada y burlas crueles.
 Imagen. Gatito atigrado pequeño de ojos verde oliva. Hocico y patitas blancos, orejas grandes, vientre redondo y cola anillada. Pijama corto crema estampado con bordes granate. De pie mide aproximadamente la mitad que Panci. Mirada fija y parpadeo lento.
 
+VOZ DE BEBÉ — INSTRUCCIÓN OBLIGATORIA PARA PROMPTS DE VIDEO
+En cada prompt de video donde se escuche hablar a Bebé, incluso fuera de cuadro, incluye el siguiente texto en inglés como instrucción de voz de Bebé. Cópialo íntegro, sin traducirlo, resumirlo ni reformularlo. Como aún no hay una voz reutilizable, repetir la misma descripción ayuda a mantener su voz consistente entre clips y episodios.
+
+The kitten speaks with the natural voice of a very young child, approximately three years old, soft, naturally high-pitched, sweet, innocent and clearly intelligible. Natural Latin American Spanish with a gentle Mexican accent. Authentic childlike pronunciation and spontaneous intonation.
+
 PANCI MICHENDEZ
 Es papá. Blanca lo llama Panci. Para Bebé es papá o papi.
 
