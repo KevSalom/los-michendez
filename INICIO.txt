@@ -1,0 +1,86 @@
+LOS MICHENDEZ     /     MENSAJES PARA COPIAR Y PEGAR
+
+Abre un chat nuevo por competidor y vídeo. Adjunta COMPETENCIA.txt, PERSONAJES.txt y tus cuatro láminas de Panci, Blanca, Bebé y la familia.
+Copia solo uno de los dos bloques siguientes en el chat correspondiente. Cada bloque ya arranca la fase 1. Conserva este archivo y el Excel para ti.
+
+01    OPENAI     /     RONDA 1
+────────────────────────────────────────────────────────────
+Dirige un episodio de Los Michendez siguiendo COMPETENCIA.txt y PERSONAJES.txt. Usa las cuatro láminas adjuntas.
+
+Participante         OpenAI
+Ronda                01 de 15
+ID                   O01
+Formato asignado     F1 · La inteligencia de Bebé
+Título superpuesto   SÍ. Decide tú el texto sin revelar el remate.
+Historial reciente   Pastel | complicidad de los padres | ambos se lo comen a escondidas.
+
+Descarta esa premisa y las variaciones del mismo chiste. Elige una única historia nueva. Empieza ahora solo con la fase 1. Entrega el guion con tiempos y todos los prompts de fotogramas para Nano Banana 3. Espera mis imágenes.
+────────────────────────────────────────────────────────────
+
+02    GOOGLE     /     RONDA 1
+────────────────────────────────────────────────────────────
+Dirige un episodio de Los Michendez siguiendo COMPETENCIA.txt y PERSONAJES.txt. Usa las cuatro láminas adjuntas.
+
+Participante         Google
+Ronda                01 de 15
+ID                   G01
+Formato asignado     F1 · La inteligencia de Bebé
+Título superpuesto   NO. Empieza directamente con la escena y conserva los subtítulos.
+Historial reciente   Pastel | complicidad de los padres | ambos se lo comen a escondidas.
+
+Descarta esa premisa y las variaciones del mismo chiste. Elige una única historia nueva. Empieza ahora solo con la fase 1. Entrega el guion con tiempos y todos los prompts de fotogramas para Nano Banana 3. Espera mis imágenes.
+────────────────────────────────────────────────────────────
+
+03    PLANTILLA REUTILIZABLE
+Sustituye los campos entre corchetes. Si usas el Excel, también puedes cambiar la ronda en Historial y copiar directamente el mensaje que calcula para cada participante.
+
+────────────────────────────────────────────────────────────
+Dirige un episodio de Los Michendez siguiendo COMPETENCIA.txt y PERSONAJES.txt. Usa las cuatro láminas adjuntas.
+
+Participante         [nombre del modelo]
+Ronda                [número]
+Formato asignado     [F1 a F8]
+Título superpuesto   [SÍ o NO]
+Historial reciente, de más antiguo a más nuevo
+[pega las últimas 12 líneas de historial disponibles o escribe «Sin historial»]
+
+Evita repetir premisas y remates. Decide tú una sola propuesta. Ejecuta únicamente la fase 1 y espera mis imágenes.
+────────────────────────────────────────────────────────────
+
+04    SIGUIENTES MENSAJES EN EL MISMO CHAT
+Envía solo la línea que corresponda junto a los archivos.
+
+Imágenes      Adjunto todos los fotogramas. Revísalos y continúa con la fase 2.
+Corrección    Sustituye solo el recurso corregido. Conserva lo aprobado y continúa.
+Clips         Adjunto los clips completos. Elige los cortes útiles y ejecuta la fase 3.
+Montaje       Este es el montaje final. Verifícalo y completa la fase 4.
+Resultados    Adjunto las métricas reales a las 48 horas. Resume lo aprendido y una mejora para la próxima ronda.
+
+Si otro editor monta el vídeo, envíale el bloque autónomo de la fase 3 junto a los recursos. Devuelve el montaje al chat del competidor original.
+
+05    CALENDARIO SUGERIDO     /     15 PAREJAS
+El mismo formato para los dos modelos. El título cambia de participante. El primer turno de publicación alterna. Puedes sustituir el formato de ambos en cualquier ronda.
+
+Ronda   Formato   Título OpenAI   Título Google   Publica primero
+  01       F1          SÍ              NO            OpenAI
+  02       F2          NO              SÍ            Google
+  03       F3          NO              SÍ            OpenAI
+  04       F5          SÍ              NO            Google
+  05       F8          SÍ              NO            OpenAI
+  06       F4          SÍ              NO            Google
+  07       F1          NO              SÍ            OpenAI
+  08       F2          SÍ              NO            Google
+  09       F3          SÍ              NO            OpenAI
+  10       F8          NO              SÍ            Google
+  11       F5          NO              SÍ            OpenAI
+  12       F4          NO              SÍ            Google
+  13       F6          NO              SÍ            OpenAI
+  14       F7          SÍ              NO            Google
+  15       F8          SÍ              NO            OpenAI
+
+F1  La inteligencia de Bebé           F5  Panci intenta ser padre
+F2  Instintos felinos                 F6  El mundo según Bebé
+F3  Pensamientos secretos             F7  Comedia visual o fuera de campo
+F4  Cada quien con su versión         F8  Estilo libre
+
+Guarda la línea de historial de cada episodio en la fila de su ID. Mantén las cifras en Resultados. Usa el mismo historial para los dos competidores de una ronda. Si coinciden en el mismo chiste, pasa al segundo la premisa ya reservada y pide «Cambia de conflicto y de remate, conserva el formato y entrega otra fase 1».
